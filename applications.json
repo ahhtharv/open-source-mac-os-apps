@@ -15112,6 +15112,24 @@
       "short_description" : "Control center around the MacBook notch: system metrics, now playing, quick notes, screen recording and task profiles.",
       "title" : "NotchDeck"
     },
+        {
+      "categories" : [
+        "utilities",
+        "menubar",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ahhtharv/NotchDrawer/main/assets/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/ahhtharv/NotchDrawer",
+      "repo_url" : "https://github.com/ahhtharv/NotchDrawer",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ahhtharv/NotchDrawer/main/assets/demo-preview.png"
+      ],
+      "short_description" : "Temporary file drawer tucked inside the MacBook notch with smart ZIP peek, AirDrop, and an upload-dialog staging folder.",
+      "title" : "NotchDrawer"
+    },
     {
       "categories" : [
         "productivity",
